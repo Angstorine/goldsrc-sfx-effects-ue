@@ -151,3 +151,12 @@ See [LICENSE](Plugins/GoldSrcAudio/LICENSE) and [LICENSE-MIT](Plugins/GoldSrcAud
 
 - **[chelovek-jpeg/goldsrc-dsp](https://github.com/chelovek-jpeg/goldsrc-dsp)** — the inspiration and foundation of this Unreal Engine port, including its GoldSrc DSP implementation, preset tables, and resampling behavior.
 - The original GoldSrc audio system and its distinctive `env_sound` environments.
+
+## RoadMap
+
+- More engine version support 
+- New Showcase 
+- Project template Update 
+- Video Tutorial 
+- PDF Manual 
+- Bug Fixes 
