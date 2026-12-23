@@ -8,6 +8,8 @@ This project is inspired by and based on **[GoldSrc DSP by chelovek-jpeg](https:
 
 The Unreal port keeps the original DSP algorithms and coefficient tables, while replacing the VST3 host integration and editor interface with native Unreal Engine submix effects, Blueprint-accessible settings, and trigger-volume support.
 
+**[Showcase](https://youtu.be/tD37AmTa638)**
+
 ## Features
 
 - All **29 GoldSrc room presets**, from `Off` and `Generic` to `Water`, `Cavern`, and `Weirdo`.
