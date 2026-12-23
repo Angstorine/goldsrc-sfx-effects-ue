@@ -1,0 +1,21 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "GoldSrc Audio Effects",
+  "Description": "GoldSrc room DSP, resampling and configurable audio trigger volumes for Unreal Engine 4.27.",
+  "Category": "Audio",
+  "CreatedBy": "GoldSrc DSP contributors",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "GoldSrcAudio",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "4.27",
+  "Category": "Validation",
+  "Description": "Local build validation for the GoldSrcAudio plugin.",
+  "Modules": [
+    {
+      "Name": "GoldSrcAudioValidation",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "GoldSrcAudio",
+      "Enabled": true
+    }
+  ]
+}
